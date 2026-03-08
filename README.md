@@ -29,7 +29,7 @@
 ## 安装
 
 ```bash
-git clone https://github.com/puyuewang/shuge-mcp-server.git
+git clone https://github.com/Mocooa/shuge-mcp-server.git
 cd shuge-mcp-server
 npm install
 npm run build
